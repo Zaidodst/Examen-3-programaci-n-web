@@ -13,3 +13,9 @@ export interface ProductsResponse {
   limit: number
   count: number
 }
+
+export interface Category{
+  id: number
+  name: string
+  description: string
+}
